@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="1996-97시즌부터 2023-24시즌까지 NBA 센터 포지션의 슛 위치 변화와 득점 효율을 분석한 디지털 인문학 보고서">
+  <meta name="theme-color" content="#101827">
+  <title>NBA 센터 포지션의 시대별 슛 위치 변화와 득점 효율 분석</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">COURT<span>DATA</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="목차 열기" aria-expanded="false">☰</button>
+    <a class="top-link" href="#conclusion">연구 결론 보기 ↓</a>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="side-label">REPORT CONTENTS</div>
+    <a href="#overview" class="nav-link active">연구 개요</a>
+    <a href="#method" class="nav-link">연구 대상 및 방법</a>
+    <a href="#location" class="nav-link">슛 위치 분포</a>
+    <a href="#threepoint" class="nav-link">3점슛 시도 비중</a>
+    <a href="#efficiency" class="nav-link">시대별 슈팅 효율</a>
+    <a href="#players" class="nav-link">대표 선수 사례</a>
+    <a href="#meaning" class="nav-link">종합 분석</a>
+    <a href="#limits" class="nav-link">연구의 한계</a>
+    <a href="#conclusion" class="nav-link">결론</a>
+    <div class="sidebar-footer">DIGITAL HUMANITIES<br>NBA DATA STUDY</div>
+  </aside>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">DIGITAL HUMANITIES · SPORTS DATA</div>
+        <h1>NBA 센터 포지션의<br><span>시대별 슛 위치 변화</span>와<br>득점 효율 분석</h1>
+        <p class="hero-sub">전체 선수 통계와 대표 선수 사례 비교를 중심으로</p>
+        <div class="hero-meta">
+          <span>분석 기간 <b>1996–97 — 2023–24</b></span>
+          <span>분석 대상 <b>NBA 센터(C)</b></span>
+          <span>작성자 <b>2022131421</b></span>
+        </div>
+        <a class="primary-button" href="#overview">보고서 읽기 <span>→</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="court court-one"></div><div class="court court-two"></div>
+        <div class="court-dot"></div>
+        <div class="hero-stat"><strong>28</strong><small>SEASONS</small></div>
+        <div class="hero-caption">FROM POST PLAY<br>TO PERIMETER SKILL</div>
+      </div>
+    </section>
+
+    <section class="content-section" id="overview">
+      <div class="section-kicker">01 / OVERVIEW</div>
+      <h2>연구 개요</h2>
+      <p class="lead">전통적으로 골밑에서 활약하던 NBA 센터는 현대 농구에서 어떤 방식으로 공격 범위를 넓혀 왔을까?</p>
+      <p>농구에서 센터(Center)는 전통적으로 골밑에서 리바운드와 수비를 담당하고, 포스트업과 근거리 슛을 통해 득점하는 역할을 수행해 왔다. 그러나 현대 NBA에서는 3점슛의 중요성 확대와 공격 전술의 변화에 따라 센터의 역할에도 변화가 나타났다. 일부 센터들은 미드레인지와 3점슛을 활용하고, 패스를 통해 팀의 경기 운영에도 참여하고 있다.</p>
+      <p>본 연구는 1996-97시즌부터 2023-24시즌까지 NBA 센터 포지션의 슛 위치와 득점 효율을 분석하고, 대표 선수 네 명의 사례를 통해 전체 통계에서 나타난 변화가 실제 선수들의 공격 방식에서 어떻게 나타나는지 살펴본다.</p>
+      <div class="question-grid">
+        <article class="question-card"><span>Q1</span><p>NBA 센터 전체의 슛 위치 분포는 시대에 따라 어떻게 변화했는가?</p></article>
+        <article class="question-card"><span>Q2</span><p>센터들의 3점슛 시도 비중과 슈팅 성공률은 시대별로 어떠한 차이를 보이는가?</p></article>
+        <article class="question-card"><span>Q3</span><p>전체 센터 통계에서 확인되는 변화는 대표 선수들의 공격 방식에서도 나타나는가?</p></article>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="method">
+      <div class="section-kicker">02 / DATA & METHOD</div>
+      <h2>연구 대상 및 방법</h2>
+      <p>NBA 정규시즌에 출전하고 공식 통계에서 센터(C)로 분류된 선수들을 대상으로 하였다. 분석 기간은 시대별 비교를 위해 세 구간으로 구분하였다. 이는 연구상의 기준이며, 전술 변화가 특정 시즌을 경계로 갑자기 발생했다는 의미는 아니다.</p>
+      <div class="era-grid">
+        <article class="era-card"><div class="era-number">01</div><div class="era-name">전통적 센터 시대</div><div class="era-years">1996–97 ~ 2005–06</div><p>골밑 공격과 포스트업 중심</p></article>
+        <article class="era-card"><div class="era-number">02</div><div class="era-name">과도기</div><div class="era-years">2006–07 ~ 2015–16</div><p>미드레인지와 외곽 공격의 확대</p></article>
+        <article class="era-card"><div class="era-number">03</div><div class="era-name">현대적 센터 시대</div><div class="era-years">2016–17 ~ 2023–24</div><p>3점슛과 다기능적 공격 역할</p></article>
+      </div>
+      <h3>데이터 수집 및 분석 도구</h3>
+      <div class="tool-list">
+        <span>NBA Stats</span><span>nba_api</span><span>Python</span><span>pandas</span><span>NumPy</span><span>matplotlib</span><span>seaborn</span><span>Google Colab</span>
+      </div>
+      <p>선수별 슛 위치 통계는 <b>LeagueDashPlayerShotLocations</b>를 통해 수집하고, 개별 선수의 슛 좌표와 성공 여부는 <b>ShotChartDetail</b>을 활용하였다. 수집한 데이터는 pandas로 정리하고 matplotlib과 seaborn으로 시각화하였다.</p>
+      <div class="formula-grid">
+        <div class="formula"><small>3점슛 성공률</small><strong>3점슛 성공 수 ÷ 3점슛 시도 수 × 100</strong></div>
+        <div class="formula"><small>3점슛 시도 비중</small><strong>3점슛 시도 수 ÷ 전체 야투 시도 수 × 100</strong></div>
+      </div>
+      <p class="note">시대별 성공률은 개별 선수 성공률의 단순 평균이 아니라, 해당 시대의 전체 성공 횟수를 전체 시도 횟수로 나누어 계산하는 방식을 사용하였다.</p>
+    </section>
+
+    <section class="content-section" id="location">
+      <div class="section-kicker">03 / SHOT LOCATION</div>
+      <h2>시대별 슛 위치 분포</h2>
+      <p>센터 전체의 슛 위치를 제한구역, 페인트존(골밑 제외), 미드레인지, 코너 3점슛, 아크 상단 3점슛으로 구분하였다. 아래 그래프는 시대별 각 구역의 슛 시도 비중을 나타낸다.</p>
+      <figure class="chart-figure">
+        <img src="assets/shot-location-by-era.png" alt="시대별 NBA 센터 전체의 슛 위치 분포 히트맵">
+        <figcaption><b>그림 1.</b> 시대별 NBA 센터 전체의 슛 위치 분포</figcaption>
+      </figure>
+      <div class="data-table-wrap">
+        <table>
+          <thead><tr><th>슛 구역</th><th>전통적 센터 시대</th><th>과도기</th><th>현대적 센터 시대</th></tr></thead>
+          <tbody>
+            <tr><td>제한구역(골밑)</td><td>51.87%</td><td>45.66%</td><td>32.63%</td></tr>
+            <tr><td>페인트존(골밑 제외)</td><td>29.45%</td><td>22.96%</td><td>19.09%</td></tr>
+            <tr><td>미드레인지</td><td>17.82%</td><td>22.76%</td><td>11.09%</td></tr>
+            <tr><td>왼쪽 코너 3점</td><td>0.19%</td><td>1.77%</td><td>3.40%</td></tr>
+            <tr><td>오른쪽 코너 3점</td><td>0.20%</td><td>1.44%</td><td>4.00%</td></tr>
+            <tr><td>아크 상단 3점</td><td>0.47%</td><td>5.41%</td><td>29.79%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>전통적 센터 시대에는 제한구역과 페인트존의 비중이 높았지만, 현대적 센터 시대에는 아크 상단 3점슛 구역의 비중이 크게 확대된 것으로 나타난다. 이는 센터의 공격 활동 범위가 골밑에서 외곽으로 확장되었음을 보여준다.</p>
+    </section>
+
+    <section class="content-section tinted" id="threepoint">
+      <div class="section-kicker">04 / THREE-POINT TREND</div>
+      <h2>시즌별 3점슛 시도 비중</h2>
+      <p>센터 포지션의 변화에서 주목할 부분은 외곽 공격의 활용이다. 1996-97시즌부터 2023-24시즌까지 센터 전체의 3점슛 시도 비중을 시즌별로 비교하였다.</p>
+      <figure class="chart-figure">
+        <img src="assets/three-point-share-by-season.png" alt="NBA 센터의 시즌별 3점슛 시도 비중 선 그래프">
+        <figcaption><b>그림 2.</b> NBA 센터의 시즌별 3점슛 시도 비중</figcaption>
+      </figure>
+      <p>그래프에서는 2000년대 중반 이후 센터의 외곽슛 활용이 증가하는 양상이 나타나며, 2016-17시즌 이후에는 3점슛 시도 비중이 더욱 높아진 모습을 확인할 수 있다. 이는 센터들이 과거보다 외곽에서 공격에 참여하는 경우가 많아졌음을 의미한다.</p>
+      <div class="insight"><span class="insight-label">해석 포인트</span><p>단순히 3점슛 시도 수만 비교하기보다는 전체 야투 시도 중 3점슛이 차지하는 비율을 살펴보는 것이 중요하다. 이를 통해 공격 규모의 차이를 고려한 외곽 공격 활용 정도를 비교할 수 있다.</p></div>
+    </section>
+
+    <section class="content-section" id="efficiency">
+      <div class="section-kicker">05 / SHOOTING EFFICIENCY</div>
+      <h2>시대별 슈팅 효율 비교</h2>
+      <p>슛 시도 위치의 변화가 실제 득점 효율과 어떠한 관계를 맺고 있는지 확인하기 위해 시대별 2점슛, 3점슛, 전체 야투 성공률을 비교하였다.</p>
+      <div class="efficiency-table">
+        <div class="eff-row eff-head"><span>시대</span><span>2점슛 성공률</span><span>3점슛 성공률</span><span>전체 야투 성공률</span></div>
+        <div class="eff-row"><b>전통적 센터 시대</b><span>53.4%</span><span>31.2%</span><span>53.2%</span></div>
+        <div class="eff-row"><b>과도기</b><span>52.5%</span><span>33.5%</span><span>50.8%</span></div>
+        <div class="eff-row"><b>현대적 센터 시대</b><span>53.3%</span><span>33.3%</span><span>45.9%</span></div>
+      </div>
+      <figure class="chart-figure">
+        <img src="assets/shooting-efficiency-by-era.png" alt="시대별 NBA 센터의 2점슛, 3점슛, 전체 야투 성공률 비교 그래프">
+        <figcaption><b>그림 3.</b> 시대별 NBA 센터의 슈팅 효율 비교</figcaption>
+      </figure>
+      <p>분석 결과, 3점슛 시도 비중이 증가했다고 해서 슈팅 성공률이 함께 상승하는 것은 아니었다. 3점슛 성공률은 과도기에 33.5%로 가장 높았고 현대적 센터 시대에는 33.3%로 나타났다. 따라서 공격 방식의 변화와 득점 효율의 변화는 구분하여 해석해야 한다.</p>
+      <p class="note">위 수치는 제출된 보고서의 시대별 통계표를 그대로 반영하였다. 원자료를 다시 계산한 값이 아니라 보고서에 기재된 결과이다.</p>
+    </section>
+
+    <section class="content-section tinted" id="players">
+      <div class="section-kicker">06 / PLAYER CASE STUDIES</div>
+      <h2>대표 선수 사례 분석</h2>
+      <p>전체 센터 통계에서 확인되는 시대적 변화를 구체적으로 이해하기 위해 네 명의 선수를 선정하였다. 선수별 슛 차트는 성공과 실패 슛의 위치를 보여준다.</p>
+      <div class="player-grid">
+        <article class="player-card">
+          <div class="player-image"><img src="assets/shaq-shot-chart.png" alt="샤킬 오닐 슛 위치 차트"></div>
+          <div class="player-info"><div class="player-era">TRADITIONAL CENTER</div><h3>샤킬 오닐</h3><p>골밑 공격과 포스트업을 중심으로 활약한 전통적 센터의 사례이다. 신체적 우위와 골밑 장악력을 활용하여 득점하는 공격 방식을 보여준다.</p></div>
+        </article>
+        <article class="player-card">
+          <div class="player-image"><img src="assets/marc-gasol-shot-chart.png" alt="마크 가솔 슛 위치 차트"></div>
+          <div class="player-info"><div class="player-era">TRANSITION</div><h3>마크 가솔</h3><p>골밑 공격뿐 아니라 중거리슛과 패스 능력을 갖춘 센터이다. 센터의 역할이 단순한 득점에 한정되지 않는다는 점을 보여준다.</p></div>
+        </article>
+        <article class="player-card">
+          <div class="player-image"><img src="assets/brook-lopez-shot-chart.png" alt="브룩 로페즈 슛 위치 차트"></div>
+          <div class="player-info"><div class="player-era">MODERN CENTER</div><h3>브룩 로페즈</h3><p>전통적인 골밑 공격을 수행했던 선수에서 외곽 슈팅을 적극적으로 활용하는 선수로 발전한 사례이다. 3점슛으로 상대 수비를 외곽으로 끌어내는 전술적 의미가 있다.</p></div>
+        </article>
+        <article class="player-card">
+          <div class="player-image"><img src="assets/nikola-jokic-shot-chart.png" alt="니콜라 요키치 슛 위치 차트"></div>
+          <div class="player-info"><div class="player-era">MODERN CENTER</div><h3>니콜라 요키치</h3><p>슈팅뿐 아니라 패스와 경기 운영 능력을 함께 갖춘 현대 센터의 사례이다. 센터가 팀 공격의 중심이 될 수 있다는 점을 보여준다.</p></div>
+        </article>
+      </div>
+      <p>대표 선수 네 명의 사례는 전체 센터 통계에서 나타난 시대적 변화를 구체적으로 이해하는 데 도움을 준다. 다만 특정 선수의 사례를 모든 센터의 일반적인 특징으로 해석해서는 안 되며, 선수 개인의 기술과 팀 전술, 경기 내 역할의 차이를 고려해야 한다.</p>
+    </section>
+
+    <section class="content-section" id="meaning">
+      <div class="section-kicker">07 / DISCUSSION</div>
+      <h2>종합 분석 및 디지털 인문학적 의의</h2>
+      <div class="discussion-grid">
+        <article><div class="discussion-num">A</div><h3>센터 포지션의 역할 변화</h3><p>센터의 공격 활동 범위는 골밑 중심에서 미드레인지와 3점슛 구역까지 확장되었다. 이는 선수 개인의 기술 발전뿐 아니라 농구 전술과 공격 공간 활용 방식의 변화와 관련이 있다.</p></article>
+        <article><div class="discussion-num">B</div><h3>정량 분석과 사례 비교</h3><p>전체 선수 데이터를 통해 집단적 경향을 확인하고, 대표 선수의 슛 차트를 통해 개별 선수의 공격 방식과 비교하였다. 정량적 분석과 정성적 해석을 결합했다는 점에서 의미가 있다.</p></article>
+        <article><div class="discussion-num">C</div><h3>디지털 인문학적 의의</h3><p>NBA 경기 데이터를 수집·가공하고 시각화하여 스포츠 전술의 역사적 변화를 수치와 이미지로 표현하였다. 텍스트 중심의 설명을 넘어 데이터 기반으로 시대별 변화를 살펴보았다.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="limits">
+      <div class="section-kicker">08 / LIMITATIONS</div>
+      <h2>연구의 한계</h2>
+      <ol class="limit-list">
+        <li>NBA 공식 통계의 포지션 정보가 실제 경기에서 선수가 수행하는 역할을 완벽하게 반영하지는 못한다. 현대 농구에서는 센터와 파워포워드의 역할이 겹치는 경우가 많다.</li>
+        <li>시대별 경기 속도와 팀 전술, 3점슛 활용 방식이 다르므로 슛 시도 비중만으로 공격 전술의 변화를 완전히 설명하기 어렵다.</li>
+        <li>대표 선수 네 명은 전체 센터를 대표하는 표본이 아니므로, 선수 사례는 전체 통계에서 확인된 변화를 보충하는 자료로 해석해야 한다.</li>
+        <li>본 연구는 슛 위치와 성공률을 중심으로 분석하였기 때문에 패스, 리바운드, 수비 기여도 등 센터의 모든 역할을 평가하지는 못했다.</li>
+      </ol>
+    </section>
+
+    <section class="content-section conclusion" id="conclusion">
+      <div class="section-kicker">09 / CONCLUSION</div>
+      <h2>결론</h2>
+      <p class="lead">NBA 센터는 골밑 득점에 집중하던 역할에서 벗어나, 외곽 슈팅과 경기 운영까지 수행하는 다기능적 포지션으로 변화해 왔다.</p>
+      <p>본 연구는 1996-97시즌부터 2023-24시즌까지 NBA 센터 포지션의 슛 위치와 득점 효율을 시대별로 비교하였다. 전체 센터의 시즌별 데이터를 활용하여 시대별 통계를 산출하고, 샤킬 오닐·마크 가솔·브룩 로페즈·니콜라 요키치의 사례를 통해 전체 통계의 변화가 개별 선수의 공격 방식에서 어떻게 나타나는지 살펴보았다.</p>
+      <p>분석 결과, 센터의 공격 범위는 골밑 중심에서 외곽으로 확대되는 경향을 보였다. 특히 3점슛 시도 비중의 변화는 현대 NBA에서 센터의 공격 역할이 달라졌음을 보여주는 지표이다. 다만 외곽 공격의 확대가 반드시 슈팅 효율의 향상을 의미하지는 않으므로 두 요소를 구분하여 해석할 필요가 있다.</p>
+      <p>궁극적으로 본 연구는 스포츠 데이터 분석이 경기 기록의 정리를 넘어 특정 시대의 전술과 선수 역할의 변화를 이해하는 연구 방법으로 활용될 수 있음을 보여준다.</p>
+      <div class="final-quote">“데이터는 경기의 결과뿐 아니라,<br>경기가 변화해 온 방식도 보여준다.”</div>
+    </section>
+
+    <footer class="site-footer">
+      <div><b>COURT DATA / NBA CENTER STUDY</b><span>Digital Humanities Report · 2026</span></div>
+      <a href="#top">맨 위로 ↑</a>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
